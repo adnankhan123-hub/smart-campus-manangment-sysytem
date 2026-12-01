@@ -5,7 +5,7 @@
 :root {
     font-family: Arial, Helvetica, sans-serif;
     color: #1e293b;
-    background: #f4f7fc;
+    background: #f4f7fb;
     font-synthesis: none;
 }
 
@@ -254,7 +254,7 @@ input {
 .welcome-icon {
     width: 65px;
     height: 65px;
-    background: #ffffff26;
+    background: rgba(255, 255, 255, 0.15);
     font-size: 21px;
 }
 
@@ -272,7 +272,7 @@ input {
     background: white;
     border: 1px solid #e8edf5;
     border-radius: 12px;
-    box-shadow: 0 4px 15px #0f172a05;
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.02);
 }
 
 .stat-icon {
@@ -323,7 +323,7 @@ input {
     background: white;
     border: 1px solid #e8edf5;
     border-radius: 12px;
-    box-shadow: 0 4px 15px #0f172a05;
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.02);
 }
 
 .section-heading {
@@ -377,7 +377,7 @@ input {
 
 .form-section input:focus {
     border-color: #3b82f6;
-    box-shadow: 0 0 0 3px #3b82f61a;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
 }
 
 .form-section button {
